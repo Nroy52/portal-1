@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --card-border: #fbbf24; } /* amber border accent stays */
+
+.card { @apply bg-white rounded-xl shadow-subtle border; border-color: var(--card-border); }
+/* Square icon buttons to match Messenger/Notifications */
+.btn-square { @apply h-10 w-10 p-0 grid place-items-center rounded-xl border hover:shadow-subtle; border-color: var(--card-border); }
+
+/* Consistent search input height */
+.input-search { @apply input h-10; }
+
+.card-header { @apply font-semibold text-slate-700; }
+.card-subtle { @apply bg-white rounded-xl border; border-color: #fce7b2; }
+.input { @apply w-full rounded-lg border px-3 py-2 outline-none focus:ring-2 focus:ring-amber-400; }
+.btn { @apply inline-flex items-center justify-center rounded-xl border px-3 py-2 hover:shadow-subtle; border-color: var(--card-border); }
+.badge { @apply inline-flex items-center rounded-full border px-2 py-0.5 text-xs; border-color: var(--card-border); }
+.link { @apply text-slate-700 hover:underline; }
